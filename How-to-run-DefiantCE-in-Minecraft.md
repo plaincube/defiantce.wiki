@@ -1,4 +1,4 @@
-Download the MCP compiled Jar file from either the repository's files or from the releases page.
+Download the DefiantCE compiled Jar file from either the repository's files or from the releases page.
 
 Minecraft launcher/TLauncher:
 Open your Minecraft versions folder in .minecraft and create a folder. You may rename it to anything you want, but you must remember its name,as it will appear as such in your Minecraft launcher. You can run it from the launcher now.

@@ -1,4 +1,3 @@
-# What is m6?
 m6, also known as month 6 structure, is the client structure for DefiantCE June-July, July-August and possibly some versions in the future.
 The m6 structure was adapted from [Gamrboy4life](https://www.youtube.com/c/Gamrboy4life)'s [MC hack client tutorial series](https://www.youtube.com/playlist?list=PLAotXNid8EBa0ZB0EQYuw5XnZdrN1C55s), which consists of:
 1. The module (mod)

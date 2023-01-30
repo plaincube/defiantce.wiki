@@ -7,3 +7,5 @@ The m6 structure was adapted from [Gamrboy4life](https://www.youtube.com/c/Gamrb
 
 I might update the structure soon, to s2 (short for structure 2).
 Documentation for s2 will be up soon.
+
+EDIT: s2 Project will return in form of DefiantNextGen (DefiantNG), with both hack and optimised versions. 
